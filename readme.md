@@ -1,173 +1,49 @@
-# 🚀 Kirtan Rathod Portfolio
+# Kirtan Rathod · Full Stack Developer
 
-A modern, responsive, and developer-focused portfolio website built to showcase my skills, projects, experience, education, and achievements as a Full-Stack Developer.
+I build web applications in Ahmedabad, India. My portfolio follows my path from studying Computer Engineering at Government Engineering College, Modasa, to working on vessel tracking at Infosys Springboard and backend systems at Alpha E Barcode Solutions.
 
-## 🌐 Live Demo
+[Résumé](portfolio/public/Resume-May%282026%29.pdf) · [LinkedIn](https://www.linkedin.com/in/kirtan-rathod-5ab728274) · [GitHub](https://github.com/CodeExplorer777) · [Email](mailto:kirtanrathod1123@gmail.com)
 
-Coming Soon
+## Selected projects
 
-## 📖 About
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [SkillsForgeAI](https://github.com/CodeExplorer777/SkillsForgeAI) | Identifies skill gaps, suggests learning paths and helps users prepare for interviews. | React, Node.js, Express, PostgreSQL |
+| [Maritime Vessel Tracking System](https://github.com/CodeExplorer777/MVTPS) | Displays live vessel data through an authenticated monitoring interface. | React, Django, JWT |
+| [Weather App](https://github.com/CodeExplorer777/Weathr) | Shows current weather conditions using data from OpenWeather. | React, JavaScript |
 
-This portfolio is designed to reflect my professional journey as a Computer Engineering student and aspiring Software Engineer. It highlights my technical skills, development experience, featured projects, certifications, and career aspirations in a clean and interactive user interface.
+## About the site
 
-The website follows modern UI/UX principles with smooth animations, responsive layouts, and a professional design suitable for recruiters, hiring managers, and potential collaborators.
+I built the portfolio with React and Vite. A chronological timeline connects my coursework, internships and academic award. The skills section groups technologies by discipline, with logos from Simple Icons and symbols from Lucide.
 
-## ✨ Features
+The responsive layout uses Manrope, a monochrome portrait and orange accents. Scroll reveals, button feedback and expandable skill lists respect the device’s reduced-motion preference.
 
-* Responsive design for all devices
-* Modern glassmorphism-inspired UI
-* Interactive hero section
-* Professional About Me section
-* Skills showcase with categorized technologies
-* Featured projects gallery
-* Education and experience timeline
-* Certifications and achievements section
-* Contact form and social links
-* Smooth animations and transitions
-* SEO-friendly structure
-* Fast loading and optimized performance
+## Run locally
 
-## 🛠️ Tech Stack
+Use Node.js 24 and npm. The React app lives in the `portfolio/` subdirectory.
 
-### Frontend
-
-* React.js
-* Vite
-* JavaScript (ES6+)
-* Tailwind CSS
-
-### UI & Icons
-
-* Lucide React
-* Custom CSS Animations
-
-### Development Tools
-
-* Git
-* GitHub
-* VS Code
-
-## 📂 Project Structure
-
-```bash
-portfolio/
-│
-├── public/
-│
-├── src/
-│   ├── assets/
-│   ├── components/
-│   │   ├── Navbar.jsx
-│   │   ├── Hero.jsx
-│   │   ├── About.jsx
-│   │   ├── Skills.jsx
-│   │   ├── Projects.jsx
-│   │   ├── Experience.jsx
-│   │   ├── Contact.jsx
-│   │   └── Footer.jsx
-│   │
-│   ├── data/
-│   ├── pages/
-│   ├── App.jsx
-│   └── main.jsx
-│
-├── package.json
-├── vite.config.js
-└── README.md
-```
-
-## 💻 Featured Projects
-
-### SkillsForgeAI
-
-AI-powered career development platform that helps users identify skill gaps, track progress, and prepare for technical interviews.
-
-**Tech Stack:** React, Node.js, Express.js, PostgreSQL, JWT
-
-### Job Portal 2.0
-
-A full-stack recruitment platform for job seekers and recruiters.
-
-**Tech Stack:** React, Node.js, Express.js, PostgreSQL
-
-### Admin Dashboard
-
-A responsive analytics dashboard with modern UI components and data visualization.
-
-**Tech Stack:** React, Tailwind CSS
-
-### House Manager App
-
-Mobile application for managing household tasks and expenses.
-
-**Tech Stack:** React Native
-
-## 👨‍🎓 Education
-
-**Bachelor of Technology (Computer Engineering)**
-Government Engineering College, Modasa
-Gujarat Technological University (GTU)
-
-## 🏆 Certifications & Achievements
-
-* Infosys Springboard Internship
-* GTU AI Summer Internship
-* IBM CSRBOX Internship
-* Full-Stack Web Development Projects
-* AI and Software Development Enthusiast
-
-## 🚀 Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/your-username/portfolio.git
-```
-
-Navigate to the project directory:
-
-```bash
-cd portfolio
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
+```sh
+git clone https://github.com/CodeExplorer777/Portfolio.git
+cd Portfolio/portfolio
+npm ci
 npm run dev
 ```
 
-Build for production:
+Open the local URL printed by Vite. The portfolio requires no API keys or environment variables.
 
-```bash
-npm run build
-```
+## Deploy on Vercel
 
-Preview production build:
+Import the GitHub repository and set **Root Directory** to **`portfolio`**. The repository root has a separate package file without the app’s build scripts.
 
-```bash
-npm run preview
-```
+| Setting | Value |
+| --- | --- |
+| Framework preset | Vite |
+| Install command | `npm ci` |
+| Build command | `npm run build` |
+| Output directory | `dist` |
 
-## 📬 Contact
+See the [app guide](portfolio/README.md) for content updates and local production checks.
 
-**Kirtan Rathod**
+## License
 
-* Email: [kr692613@gmail.com](mailto:kr692613@gmail.com)
-* GitHub: https://github.com/CodeExplorer777
-* LinkedIn: Add Your LinkedIn Profile
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
-⭐ If you like this project, consider giving it a star on GitHub.
-
-
+MIT
