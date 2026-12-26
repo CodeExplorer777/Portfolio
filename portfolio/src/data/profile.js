@@ -4,13 +4,13 @@ export const profile = {
   subtitle:
     "Building scalable web applications using React, Node.js, and PostgreSQL.",
 
-  email: "kr692613@gmail.com",
+  email: "kirtanrathod1123@gmail.com",
 
   github: "https://github.com/CodeExplorer777",
 
-  linkedin: "https://linkedin.com/in/your-linkedin",
+  linkedin: "https://linkedin.com/in/kirtan-rathod-5ab728274",
 
-  location: "Gujarat, India",
+  location: "Ahmedabad, India",
 
   techStack: [
     "React",
