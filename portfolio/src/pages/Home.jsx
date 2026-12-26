@@ -113,7 +113,7 @@ export default function Home(){
           <SkillGroup key={group.title} {...group} expanded={index === 0}/>
         ))}</div>
       </section>
-    </main>
+    </main> 
     <footer id="contact"><div className="wrap">
       <h2>Get in touch<span>.</span></h2>
       <a href={email}>{profile.email} <ArrowUpRight/></a>
