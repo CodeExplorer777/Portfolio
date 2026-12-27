@@ -75,7 +75,7 @@ export default function Home(){
       const control = event.target.closest("a, button, summary");
       if (!control || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       control.animate([{ scale: "1" }, { scale: control.matches(".project, summary") ? ".98" : ".93", offset: .32 }, { scale: "1" }],
-        { duration: 300, easing: "ease-out" });
+        { duration: 300, easing: "ease-out" }); 
     }
     document.addEventListener("click", press);
     return () => {
