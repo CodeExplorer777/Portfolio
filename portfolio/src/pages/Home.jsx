@@ -36,7 +36,7 @@ function Header() {
       <a className="brand" href="#home" aria-label="Kirtan Rathod home">KR<span>.</span></a>
       <nav className={open ? "open" : ""}>{sections.map(name =>
         <a key={name} aria-current={active === name ? "location" : undefined} href={"#" + name.toLowerCase()}>{name}</a>)}</nav>
-      <a className="button resume" href="/Resume-May(2026).pdf" download>Resume <Download size={17}/></a>
+      <a className="button resume" href="/Kirtan_Resume_Full_Stack.pdf" download>Resume <Download size={17}/></a>
       <button aria-label="Toggle navigation" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X/> : <Menu/>}</button>
     </div>
   </header>

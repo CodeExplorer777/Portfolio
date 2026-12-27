@@ -59,7 +59,7 @@ const Hero = () => {
                 Download Resume
               </button> */}
               <a
-              href="/Resume-May(2026).pdf"
+              href="/Kirtan_Resume_Full_Stack.pdf"
               download
               className="px-6 py-3 rounded-xl border border-slate-700"
             >
